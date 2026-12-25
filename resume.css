@@ -1,0 +1,17 @@
+/* Resume: cream ground, vermilion accents, condensed display, monospace labels, thin dividers. */
+.resume{padding:12vh 6.8vw 14vh;border-top:1px solid rgba(27,27,25,.18)}
+.resume-wrap{display:grid;grid-template-columns:34% 1fr;gap:4vw;align-items:start}
+.resume-title{font:400 clamp(40px,4.2vw,84px)/1 Display,Impact,sans-serif;text-transform:uppercase;color:var(--red);padding-top:1vh}
+.resume-copy{font:max(14px,1.05vw)/1.5 "Helvetica Neue",Arial,sans-serif;max-width:34em}
+.resume-label{display:block;margin-bottom:2.4vh;font:max(12px,.85vw) Mono,monospace;text-transform:uppercase;color:var(--red)}
+.resume-download{display:flex;align-items:center;justify-content:space-between;gap:2em;width:100%;max-width:44em;padding:3.4vh 0 1.2vh;background:none;border:0;border-top:1px solid rgba(27,27,25,.18);color:var(--ink);font:400 clamp(34px,4.6vw,76px)/1 Display,Impact,sans-serif;text-transform:uppercase;text-align:left;text-decoration:none;transition:color .3s}
+.resume-download:hover,.resume-download:focus-visible{color:var(--red)}
+.resume-download:focus-visible{outline:2px dashed var(--red);outline-offset:6px}
+.resume-download span{font:400 .65em Mono,monospace}
+@media(max-width:800px){
+  .resume{padding:10vh 7vw}
+  .resume-wrap{display:block}
+  .resume-title{font-size:13vw;margin-bottom:4vh}
+  .resume-copy{margin-bottom:5vh}
+  .resume-download{font-size:9.5vw}
+}

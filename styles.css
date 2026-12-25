@@ -1,0 +1,58 @@
+@font-face{font-family:Display;src:url(assets/anton.woff2)}
+@font-face{font-family:Mono;src:url(assets/space-mono.woff2)}
+@font-face{font-family:Hand;src:url(assets/caveat-brush.woff2)}
+:root{--ivory:#F2F3E9;--red:#D3232A;--ink:#1b1b19}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--ivory);color:var(--ink);font-family:Mono,monospace;overflow-x:hidden}
+header{position:fixed;inset:env(safe-area-inset-top,0px) 0 auto;display:flex;justify-content:space-between;align-items:center;padding:2vh 3vw;z-index:3}
+.logo{font:clamp(40px,4.4vw,86px)/1 Hand,cursive;color:var(--red);text-decoration:none;rotate:-5deg}
+.logo i{font:.4em sans-serif;vertical-align:top}
+.logo .dot-i{position:relative;display:inline-block}
+.logo .heart{position:absolute;left:50%;top:.04em;width:.34em;height:.31em;translate:-50% 0;rotate:-10deg;fill:var(--red);overflow:visible;pointer-events:none}
+button{background:none;border:0;color:var(--red);font:inherit;cursor:pointer}
+.burger{display:grid;gap:8px;padding:10px}
+.burger span{width:46px;height:4px;background:var(--red);transition:width .3s}
+.burger:hover span:nth-child(2){width:30px}
+:focus-visible{outline:2px dashed var(--red);outline-offset:4px}
+.menu{width:100%;height:100%;max-width:none;max-height:none;border:0;background:var(--ivory);padding:12vh 6vw}
+.menu[open]{display:flex;flex-direction:column;justify-content:center;gap:4vh}
+.menu ul{list-style:none;font:clamp(34px,6vw,96px)/1.2 Display,Impact,sans-serif;text-transform:uppercase;color:var(--red)}
+.close{position:absolute;top:4vh;right:4vw}
+.hero{min-height:100%;display:grid;place-items:center}
+.stage{position:relative;width:85vw;height:min(78svh,45vw);container-type:size}
+.stage>*{position:absolute}
+h1{inset:0;font:400 min(13.5cqw,30cqh)/1.15 Display,Impact,sans-serif;color:var(--red);z-index:1;pointer-events:none}
+.w{position:absolute;overflow:hidden}
+.w span{display:block;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.on .w span{transform:none}
+.hello{left:0;top:3%}.meet{left:2.6%;top:59%}.name{left:65.8%;bottom:0}
+.me{left:45%;top:50%;width:min(36cqw,82cqh);translate:-50% -50%}
+.me img{display:block;width:100%}
+.doodles{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:2;fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round;pointer-events:none}
+.flowers{stroke-width:8}
+.slot{left:66.5%;top:27%;font-size:min(3.1cqw,7cqh);color:var(--red);white-space:nowrap;opacity:0;transition:opacity .3s}
+.on .slot{opacity:1}
+.tag{left:66.2%;bottom:calc(min(13.5cqw,30cqh)*1.12);width:33.8%;font-size:max(13px,min(1.4cqw,3.1cqh));line-height:1.5}
+em{display:inline-block;width:2px;height:1.2em;margin-left:4px;vertical-align:text-bottom;background:var(--red);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{position:fixed;inset:0;z-index:5;cursor:pointer}
+.intro::before,.intro::after{content:"";position:absolute;left:0;right:0;height:50.5%;background:#000;transition:transform .6s ease-in-out}
+.intro::before{top:0}.intro::after{bottom:0}
+.intro.open::before{transform:translateY(-101%)}.intro.open::after{transform:translateY(101%)}
+.reel{position:absolute;inset:12% 0;z-index:1;transition:clip-path .4s,opacity .2s .4s;clip-path:inset(0)}
+.reel img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 55%;opacity:0}
+.reel img.show{opacity:1}
+.reel b{position:absolute;inset:0;display:grid;place-items:center;font:400 17vw Display,Impact,sans-serif;color:var(--red)}
+.shut .reel{clip-path:inset(49.8% 0);opacity:0}
+.trail i{position:fixed;left:0;top:0;border-radius:50%;background:var(--red);pointer-events:none;z-index:4}
+@media(max-aspect-ratio:1/1){
+ .stage{width:100%;aspect-ratio:auto;height:100vh;height:100svh;min-height:560px;container-type:inline-size}
+ h1{font-size:25cqw}
+ .hello{left:5%;top:11%}.meet{left:5%;top:66%}.name{right:5%;left:auto;top:78%;bottom:auto}
+ .me{left:4%;width:96%;top:auto;bottom:21%;translate:none}
+ .doodles{display:none}
+ .slot{left:auto;right:5%;top:24%;font-size:4.4cqw}
+ .tag{left:5%;width:90%;bottom:3%;font-size:max(12px,3.2cqw)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.intro{display:none}}

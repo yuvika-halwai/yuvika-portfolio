@@ -1,0 +1,13 @@
+@font-face{font-family:Quote;src:url(assets/quote.woff2)}
+.quote{position:relative;min-height:46vw;display:grid;place-content:center;padding:10vh 6vw;color:var(--red)}
+.quote blockquote{font:clamp(22px,2.7vw,56px)/1.5 Quote,cursive;-webkit-text-stroke:.35px currentColor;transform:translateX(-3vw)}
+.quote p{position:relative}
+.quote p span{display:block}
+.quote p span:nth-child(3n+2){margin-left:-.2em}
+.quote p span:nth-child(n+4){margin-left:.7em}
+.quote p::before{content:"\201C";position:absolute;right:100%;top:-.35em;font-size:1.6em;margin-right:.1em}
+.quote p span:last-child::after{content:"\201D";font-size:1.4em;margin-left:.15em;line-height:0}
+.quote footer{text-align:center;margin-top:.6em}
+.quote footer:empty{display:none}
+.zig{position:absolute;width:max(14px,1.6vw);fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:800px){.quote{min-height:80svh}.quote blockquote{transform:none}}

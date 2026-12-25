@@ -1,0 +1,23 @@
+html{scroll-behavior:smooth}
+header{transition:opacity .3s,visibility .3s}
+header.away{opacity:0;visibility:hidden}
+.menu a{color:inherit;text-decoration:none}
+.category{padding:12vh 6vw;overflow:clip}
+.category h2{font:400 clamp(44px,7vw,128px)/1.02 Display,Impact,sans-serif;text-transform:uppercase;text-align:center;color:var(--red);max-width:11em;margin:0 auto 8vh;text-wrap:balance}
+.cards{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+.slot-card{width:clamp(270px,33vw,540px);aspect-ratio:1/.92;margin:0 -.6vw 4vh;container-type:size;transition:translate .8s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.slot-card.wait:not(.in){translate:0 90px;opacity:0}
+.v0{rotate:-3deg}.v1{rotate:2deg;margin-top:9vh}.v2{rotate:-1.5deg;margin-top:3vh}
+.card{position:relative;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:7cqw;border:0;text-align:left;text-decoration:none;cursor:pointer;font:clamp(12px,4cqw,18px) Mono,monospace;transition:rotate .25s,scale .25s}
+.v0 .card{background:#7B0916;color:var(--ivory)}
+.v1 .card{background:var(--ivory);color:var(--red);border:3px solid var(--red)}
+.v2 .card{background:var(--red);color:var(--ivory)}
+.card::before{content:"";position:absolute;inset:3.5cqw;border:1.5px dashed currentColor;opacity:.45;pointer-events:none}
+.card::after{content:"✶";position:absolute;right:8cqw;top:4cqw;font:16cqw/1 sans-serif;transition:rotate .5s}
+.card strong{font:400 19cqw/1.04 Display,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+.note{align-self:flex-end;font:8cqw/1 Hand,cursive;rotate:-4deg}
+.card:hover,.card:focus-visible{scale:1.035;rotate:1.5deg}
+.card:hover::after{rotate:90deg}
+.card:hover .note{text-decoration:underline wavy}
+/* Moodboards is one long word: 86% of the standard title size so it fits inside its card. */
+#brand .slot-card:last-child .card strong{font-size:calc(19cqw * .86)}

@@ -1,0 +1,24 @@
+.faq{display:grid;grid-template-columns:26.9% 1fr;padding:12vh 3vw 16vh 2.7vw;align-items:start}
+.faq h2{font:400 6.9vw/.97 Display,Impact,sans-serif;text-transform:uppercase;color:var(--red);margin-top:1.4vw}
+.faq ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:6vw;row-gap:4.8vw}
+.faq li>span{font-size:max(12px,.85vw);color:var(--red)}
+.faq h3{font:400 max(28px,2.55vw)/1.1 Display,Impact,sans-serif;text-transform:uppercase;margin:.5vw 0 .9vw;max-width:12.5em;text-wrap:balance}
+.faq p{font:max(15px,1.1vw)/1.42 "Helvetica Neue",Arial,sans-serif;max-width:31em;margin-bottom:.45em}
+.faq p a{color:var(--red);overflow-wrap:anywhere;text-underline-offset:3px}
+.fade.wait{opacity:0;translate:0 24px}
+.fade{transition:opacity .6s var(--d,0s),translate .6s var(--d,0s)}
+.mail{position:fixed;right:1.2vw;bottom:calc(3vh + env(safe-area-inset-bottom,0px));width:clamp(46px,4.6vw,78px);rotate:-8deg;z-index:3;opacity:1;visibility:visible;animation:rock 3s ease-in-out infinite;transition:rotate .25s}
+.mail.show{opacity:1;visibility:visible}
+.mail:hover{rotate:8deg}
+.mail:focus-visible{outline:2px dashed var(--red);outline-offset:6px;border-radius:6px}
+.mail svg{display:block;width:100%}
+.mail rect{fill:var(--red)}
+.mail path{fill:none;stroke:var(--ivory);stroke-width:3;stroke-linejoin:round}
+@media(max-width:800px){
+ .faq{grid-template-columns:1fr;padding:9vh 7vw 16vh}
+ .faq h2{font-size:21vw;margin:0 0 6vh}
+ .faq ol{display:block}
+ .faq li{margin-bottom:6vh}
+ .faq li>span{font-size:13px}
+ .faq h3{margin:6px 0 10px}
+}
