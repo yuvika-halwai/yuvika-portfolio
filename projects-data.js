@@ -1,8 +1,8 @@
 // Add a project: add a line. Add its page: put the link in "url".
 const PROJECTS = [
   { id: "ux", title: "UX & Digital Products", tag: "ux / digital", items: [
-    { name: "EventSync", url: "" },
-    { name: "Medical Report Experience", url: "" },
+    { name: "EventSync", url: "https://www.behance.net/gallery/237632675/EventSync-One-Stop-Event-Managment-App" },
+    { name: "Medical Report Experience", url: "https://www.behance.net/gallery/256365437/Medical-Report-Experience" },
     { name: "WhatsApp Automation Website", url: "https://www.behance.net/gallery/246250151/WhatsApp-Automation-Website-for-SigmaFlux" },
   ]},
   { id: "packaging", title: "Packaging & Product Design", tag: "packaging / product", items: [
@@ -12,6 +12,6 @@ const PROJECTS = [
   { id: "brand", title: "Brand & Experience Design", tag: "brand / experience", items: [
     { name: "Meal Mail", url: "https://www.behance.net/gallery/260454311/Meal-Mail" },
     { name: "Social Media Post", url: "https://www.behance.net/gallery/260454137/Social-Media-Post", discipline: "Social Media / Visual Communication Design" },
-    { name: "Moodboards", url: "" },
+    { name: "Moodboards", url: "https://www.behance.net/gallery/260045423/Three-Brands-Three-Visual-Worlds" },
   ]},
 ];
