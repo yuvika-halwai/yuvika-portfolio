@@ -13,7 +13,7 @@
     for (const p of group.items) {
       const item = make('li', `slot-card v${n++ % 3}`);
       const card = make(p.url ? 'a' : 'button', 'card');
-      if (p.url) card.href = p.url; else card.type = 'button';
+      if (p.url) { card.href = p.url; card.target = '_blank'; card.rel = 'noopener noreferrer'; } else card.type = 'button';
       const note = make('span', 'note', '[ open ]');
       card.append(make('span', 'tag', group.tag), make('strong', '', p.name), note);
       if (!p.url) card.onclick = () => { note.textContent = 'case study coming soon'; };
