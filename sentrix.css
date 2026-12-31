@@ -1,0 +1,23 @@
+
+.sentrix-case{background:var(--ivory);color:var(--ink);font-family:inherit}
+.case-header{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw;border-bottom:1px solid rgba(0,0,0,.15)}
+.case-header a,.case-back{color:var(--red);font:inherit;text-decoration:none}
+.case-wrap{max-width:1200px;margin:auto;padding:8vh 6vw}
+.case-kicker{font:14px/1.4 Mono,monospace;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+.case-hero{min-height:65vh;display:flex;flex-direction:column;justify-content:space-between}
+.case-hero h1{font:400 clamp(72px,17vw,220px)/.82 Display,Impact,sans-serif;letter-spacing:-.04em;color:var(--red);margin:8vh 0 4vh}
+.case-hero p{max-width:640px;font-size:clamp(18px,2vw,25px);line-height:1.4}
+.case-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid currentColor;padding-top:18px;margin-top:7vh}
+.case-meta small{display:block;font:12px Mono,monospace;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.case-meta strong{font-size:15px;font-weight:500}
+.case-section{padding:9vh 0;border-top:1px solid rgba(0,0,0,.2);display:grid;grid-template-columns:minmax(150px,.7fr) 2fr;gap:5vw}
+.case-section h2{font:400 clamp(34px,5vw,64px)/.95 Display,Impact,sans-serif;text-transform:uppercase;color:var(--red);margin:0}
+.case-section p,.case-section li{font-size:17px;line-height:1.65;max-width:760px}
+.case-section ul{padding-left:1.2em}
+.case-panel{background:#232323;color:#f4f1e8;padding:clamp(24px,5vw,60px);min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+.case-panel h3{font:400 clamp(36px,7vw,90px)/.9 Display,Impact,sans-serif;text-transform:uppercase;margin:0}
+.case-panel p{color:#dedbd2}
+.case-colours{display:flex;gap:10px;margin:24px 0}
+.case-colours span{width:54px;height:54px;border:1px solid rgba(0,0,0,.15);display:block}
+.case-note{font:13px Mono,monospace;color:#666}
+@media(max-width:700px){.case-section{grid-template-columns:1fr;gap:22px}.case-meta{grid-template-columns:1fr;gap:16px}.case-wrap{padding-top:5vh}.case-hero{min-height:58vh}}
