@@ -21,3 +21,10 @@
 .case-colours span{width:54px;height:54px;border:1px solid rgba(0,0,0,.15);display:block}
 .case-note{font:13px Mono,monospace;color:#666}
 @media(max-width:700px){.case-section{grid-template-columns:1fr;gap:22px}.case-meta{grid-template-columns:1fr;gap:16px}.case-wrap{padding-top:5vh}.case-hero{min-height:58vh}}
+
+.case-source{display:inline-block;margin-top:16px;color:var(--red);font:13px/1.5 Mono,monospace;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.case-source:hover{text-decoration:underline wavy}
+.case-cover{margin:5vh 0 9vh}
+.case-cover img{display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.12)}
+.case-cover figcaption{font:11px Mono,monospace;text-transform:uppercase;color:#666;margin-top:10px}
+.case-section .case-note{font:12px/1.6 Mono,monospace;color:#686868;margin-top:20px}
