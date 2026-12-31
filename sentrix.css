@@ -1,6 +1,6 @@
 
 .sentrix-case{background:var(--ivory);color:var(--ink);font-family:inherit}
-.case-header{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw;border-bottom:1px solid rgba(0,0,0,.15)}
+.case-header{position:relative;inset:auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:24px 6vw;border-bottom:1px solid rgba(0,0,0,.15)}
 .case-header a,.case-back{color:var(--red);font:inherit;text-decoration:none}
 .case-wrap{max-width:1200px;margin:auto;padding:8vh 6vw}
 .case-kicker{font:14px/1.4 Mono,monospace;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
