@@ -4,7 +4,7 @@ const PROJECTS = [
     { name: "EventSync", url: "https://www.behance.net/gallery/237632675/EventSync-One-Stop-Event-Managment-App" },
     { name: "Medical Report Experience", url: "https://www.behance.net/gallery/256365437/Medical-Report-Experience" },
     { name: "WhatsApp Automation Website", url: "https://www.behance.net/gallery/246250151/WhatsApp-Automation-Website-for-SigmaFlux" },
-    { name: "SENTRIX", url: "sentrix.html", discipline: "Cybersecurity / Digital Product Design" },
+    { name: "SENTRIX", url: "https://www.behance.net/gallery/260650887/SENTRIX-SaaS-Security-Visibility", discipline: "Cybersecurity / Digital Product Design" },
   ]},
   { id: "packaging", title: "Packaging & Product Design", tag: "packaging / product", items: [
     { name: "Khol Ke Khao!", url: "https://www.behance.net/gallery/260046537/Khol-ke-khao-Street-Food-Packaging-Design" },
