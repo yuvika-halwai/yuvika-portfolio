@@ -21,3 +21,7 @@ header.away{opacity:0;visibility:hidden}
 .card:hover .note{text-decoration:underline wavy}
 /* Moodboards is one long word: 86% of the standard title size so it fits inside its card. */
 #brand .slot-card:last-child .card strong{font-size:calc(19cqw * .86)}
+
+/* SENTRIX: fourth UX card, styled in the existing red-and-cream system. */
+#ux .slot-card:nth-child(4) .card{background:var(--ivory);color:var(--red);border:3px solid var(--red)}
+#ux .slot-card:nth-child(4){rotate:1.5deg;margin-top:6vh}
